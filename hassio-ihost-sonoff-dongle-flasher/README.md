@@ -8,6 +8,8 @@ SONOFF Dongle Flasher supports online firmware flashing for the iHost MG21 chip 
 
 In addition to the SONOFF Dongle Flasher app, we also provide a [container version](https://hub.docker.com/r/ewelink/sonoff-dongle-flasher).
 
+> Note: The ZBDongle-E for the CH9102 chip is not supported. Please refer to [https://github.com/iHost-Open-Source-Project/hassio-ihost-addon/issues/89](here)
+
 ## Prerequisites
 
 Before using the app, please make sure the serial port is not in use (it is commonly occupied by services like Zigbee2MQTT or ZHA).
