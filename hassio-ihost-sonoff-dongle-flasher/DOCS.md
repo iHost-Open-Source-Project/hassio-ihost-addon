@@ -4,7 +4,7 @@
 
 ## 1. Introduction
 
-SONOFF Dongle Flasher supports online firmware flashing for the iHost MG21 chip and the SONOFF Dongle series (ZBDongle-P, ZBDongle-E, Dongle-M, Dongle-PMG24, Dongle-LMG21, Dongle-PZG23 and Dongle-MZG23).
+SONOFF Dongle Flasher supports online firmware flashing for the iHost MG21 chip and the SONOFF Dongle series (ZBDongle-P, ZBDongle-E, Dongle-M, Dongle-PMG24, Dongle-LMG21, Dongle-PZG23, Dongle-MZG23, Dongle-PP10 and Dongle-MP10).
 
 In addition to the SONOFF Dongle Flasher app, we also provide a [container version](https://hub.docker.com/r/ewelink/sonoff-dongle-flasher).
 
@@ -48,7 +48,7 @@ After installation, click **Start** to launch the app. Wait until the service ha
 ## 4. Use the **SONOFF Dongle Flasher App** to flash Zigbee firmware
 
 Open the web interface and click **"Connect"**. The tool will automatically scan for the iHost MG21 chip and connected Zigbee Dongles on the device running Home Assistant.
-(Currently, only **SONOFF ZBDongle-P**, **SONOFF ZBDongle-E**, **SONOFF Dongle-M**, **SONOFF Dongle-PMG24**, **SONOFF Dongle-LMG21**, **SONOFF Dongle-PZG23** and **SONOFF Dongle-MZG23** are supported.)
+(Currently, only **SONOFF ZBDongle-P**, **SONOFF ZBDongle-E**, **SONOFF Dongle-M**, **SONOFF Dongle-PMG24**, **SONOFF Dongle-LMG21**, **SONOFF Dongle-PZG23**, **SONOFF Dongle-MZG23**, **SONOFF Dongle-PP10** and **SONOFF Dongle-MP10** are supported.)
 
 ![](https://raw.githubusercontent.com/iHost-Open-Source-Project/hassio-ihost-addon/master/hassio-ihost-sonoff-dongle-flasher/images/MG21_connect_button.png)
 ![](https://raw.githubusercontent.com/iHost-Open-Source-Project/hassio-ihost-addon/master/hassio-ihost-sonoff-dongle-flasher/images/MG21_connect_scan.png)

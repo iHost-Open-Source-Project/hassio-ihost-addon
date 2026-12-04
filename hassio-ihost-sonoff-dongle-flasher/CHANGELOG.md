@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0
+
+### Added
+
+-   Added support for **SONOFF Dongle-PP10**.
+-   Added support for **SONOFF Dongle-MP10**.
+-   Added OpenThread RCP firmware support for **SONOFF Dongle-P**.
+
 ## 1.3.4
 
 ### Added
